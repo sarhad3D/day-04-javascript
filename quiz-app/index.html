@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Quiz — MERN Bootcamp</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <!-- SCREEN 1: Start Screen -->
+      <div class="screen" id="start-screen">
+        <div class="card">
+          <div class="quiz-icon">🧠</div>
+          <h1>JavaScript Quiz</h1>
+          <p class="subtitle">Test your Week 1 JavaScript knowledge</p>
+          <div class="quiz-meta">
+            <span>📝 10 Questions</span>
+            <span>⏱️ 20 seconds each</span>
+            <span>🎯 Pass: 70%</span>
+          </div>
+          <button class="btn btn-primary" id="start-btn">Start Quiz</button>
+        </div>
+      </div>
+
+      <!-- SCREEN 2: Question Screen -->
+      <div class="screen hidden" id="quiz-screen">
+        <div class="quiz-header">
+          <div class="progress-info">
+            <span id="question-counter">Question 1 of 10</span>
+            <span id="score-display">Score: 0</span>
+          </div>
+          <!-- Progress bar -->
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <!-- Timer -->
+          <div class="timer-bar">
+            <div class="timer-fill" id="timer-fill"></div>
+          </div>
+          <div class="timer-text" id="timer-text">20s</div>
+        </div>
+
+        <div class="question-card" id="question-card">
+          <div class="question-category" id="question-category"></div>
+          <h2 class="question-text" id="question-text"></h2>
+          <div class="options-grid" id="options-grid"></div>
+        </div>
+      </div>
+
+      <!-- SCREEN 3: Results Screen -->
+      <div class="screen hidden" id="results-screen">
+        <div class="card results-card">
+          <div class="results-emoji" id="results-emoji"></div>
+          <h2 id="results-title"></h2>
+          <div class="score-circle">
+            <span class="score-percent" id="score-percent"></span>
+            <span class="score-label">Score</span>
+          </div>
+          <div class="results-stats">
+            <div class="stat-item">
+              <span class="stat-value correct" id="correct-count"></span>
+              <span class="stat-label">Correct</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value wrong" id="wrong-count"></span>
+              <span class="stat-label">Wrong</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="time-stat"></span>
+              <span class="stat-label">Avg Time</span>
+            </div>
+          </div>
+          <div class="results-message" id="results-message"></div>
+          <div class="results-buttons">
+            <button class="btn btn-primary" id="retry-btn">Try Again 🔄</button>
+            <button class="btn btn-secondary" id="review-btn">
+              Review Answers 📖
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCREEN 4: Review Screen -->
+      <div class="screen hidden" id="review-screen">
+        <div class="review-header">
+          <button class="btn btn-secondary" id="back-btn">← Back</button>
+          <h2>Answer Review</h2>
+        </div>
+        <div class="review-list" id="review-list"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
